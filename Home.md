@@ -2,7 +2,7 @@
 
 ## Daftar isi
 1. Menggunakan Bahasa C atau C++
-- Modul 1.1 Persiapan dan Pengenalan Dasar Pemrograman
+- [Modul 1.1 Persiapan Dan Pengenalan Program](https://github.com/KomunitasITSmanema/Modul-Komits/wiki/1.1-Persiapan-Dan-Pengenalan-Pemrograman)
 - Modul 1.2 Percabangan
 - Modul 1.3 Perulangan, array, dan string
 - Modul 1.4 Fungsi dan Rekursi 
